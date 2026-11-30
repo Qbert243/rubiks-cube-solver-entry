@@ -21,7 +21,7 @@ import { dist1Of, initTables, solve } from './twophase.mjs';
 import { ROTS, buildTransform, inverseCube, invertMoves } from './views.mjs';
 
 /** Pass 2's pooled search budget, in search nodes across the whole set (calibrated to the 60 s wall). */
-const POOL_NODES = 300_000_000;
+const POOL_NODES = 150_000_000;
 /** Nodes per view visit inside pass 2; slices large enough that re-ascending phase 1 stays cheap. */
 const SLICE_NODES = 5_000_000;
 /** A solution this long scores full points whatever the draw (par >= 14); stop refining it. */
